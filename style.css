@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    background: rgb(255, 255, 255);
+}
+table{
+   
+    
+    background: #ffffff;
+}
+.red,.orange, .green{
+    height: 50px;
+    width: 50px;
+    /* background: green; */
+    border-radius: 50%;
+}
+#north-green{
+    background: rgb(164, 255, 164);
+    
+}
+#north-red{
+    background: #ffbaba;
+}
+#north-orange{
+    background-color: rgb(248, 247, 183);
+}
+#west-red{
+    background: #f8acac;
+}
+#west-orange{
+    background: #f5eab9;
+}
+#west-green{
+    background: #b3f79e;
+}
+#east-red{
+    background: #e9b4b4;
+}
+#east-orange{
+    background: #ecdfa3;
+}
+#east-green{
+    background: #b1f39d;
+}
+#south-red{
+    background: #fdb3b3;
+}
+#south-orange{
+    background: #f1e6b4;
+}
+#south-green{
+    background: #c3fcb1;
+}
+
+
+
+th{
+    border: 1px solid;
+    margin: '20px';
+    
+
+}
+table{
+    padding: 5px;
+    margin-left: 25%;
+
+}
+td{
+    padding: 70px ;
+    margin: 5px;
+    border: 1px solid;
+
+}
+.td1{
+    padding: 30px 30px;
+    margin: 10px;
+    border: 1px solid;
+    border-radius: 50%;
+}
+tr{
+    height: 50px;
+    width: 50px;
+}
+.tr1{
+    border: 1px solid black;
+}
+.signalTableNorth{
+    border: 1px solid;
+    margin-right: 100px;
+    margin-top: 50px;
+    
+}
+.signalTableSouth{
+    border: 1px solid;
+    margin-right: 100px;
+    margin-bottom: 50px;
+    
+
+}
+.signalTableEast{
+     border: 1px solid;
+    margin-right: 100px;
+    margin-bottom: 50px;
+}
+.signalTableWest{
+    border: 1px solid;
+    margin-right: 100px;
+    margin-bottom: 50px;
+}
